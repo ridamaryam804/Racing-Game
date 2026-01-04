@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Racing Game</title>
+    <link rel="stylesheet" href="game.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="hero_area">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand text-white" href="#">🏁 Racing Game</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Rules</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mt-5">
+            <h1 class="text-center mb-4">🏎️ Two Player Racing Game</h1>
+            
+            <!-- Score Board -->
+            <div class="row mb-4">
+                <div class="col-md-6 text-center">
+                    <h3>Player 1 Score</h3>
+                    <input type="text" id="box1" value="0" readonly class="form-control text-center fs-3">
+                </div>
+                <div class="col-md-6 text-center">
+                    <h3>Player 2 Score</h3>
+                    <input type="text" id="box2" value="0" readonly class="form-control text-center fs-3">
+                </div>
+            </div>
+
+            <!-- Game Track -->
+            <div class="race-track mb-4 p-3" style="background: linear-gradient(to right, #2c3e50, #4a6491); border-radius: 10px;">
+                <div class="d-flex align-items-center mb-3">
+                    <span class="text-white me-3">Player 1:</span>
+                    <div id="player1" style="width: 50px; height: 50px; background-color: red; border-radius: 50%; transition: margin-left 0.3s;"></div>
+                </div>
+                <div class="d-flex align-items-center">
+                    <span class="text-white me-3">Player 2:</span>
+                    <div id="player2" style="width: 50px; height: 50px; background-color: blue; border-radius: 50%; transition: margin-left 0.3s;"></div>
+                </div>
+                <!-- Finish Line -->
+                <div style="position: absolute; right: 100px; top: 50%; transform: translateY(-50%); color: white; font-weight: bold;">
+                    🏁 FINISH
+                </div>
+            </div>
+
+            <!-- Instructions -->
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h4 class="card-title">🎮 Game Instructions</h4>
+                    <ul>
+                        <li><strong>Player 1:</strong> Press <kbd>D</kbd> key to move forward</li>
+                        <li><strong>Player 2:</strong> Press <kbd>M</kbd> key to move forward</li>
+                        <li>First to reach the finish line wins!</li>
+                        <li>Win: +10 points, Lose: -10 points</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="text-center">
+                <button onclick="resetGame()" class="btn btn-danger btn-lg me-3">🔄 Reset Game</button>
+                <button onclick="addbox1()" class="btn btn-success btn-lg me-3">➕ Player 1 +10</button>
+                <button onclick="addbox2()" class="btn btn-primary btn-lg">➕ Player 2 +10</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

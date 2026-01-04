@@ -1,0 +1,37 @@
+
+
+.hero_area {
+  background-size: cover;
+  background-position: center;
+}
+/* body{
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrrM-uTrIC__-GZaWRF6x6kTLV-hiXyo8o2w&usqp=CAU");
+} */
+img{
+  width: 90%;
+  height: 700px;
+}
+.navbar {
+  background-color: transparent; /* Set your desired background color */
+}
+
+.navbar-nav {
+  background-color: rgba(218, 26, 26, 0.5); /* Semi-transparent background color for the navigation bar */
+  border-radius: 5px; /* Rounded corners for the navigation bar */
+  padding: 10px;
+}
+
+.nav-item {
+  margin: 0 10px; /* Adjust the spacing between navigation items */
+}
+
+.nav-link {
+  color: #ffffff; /* Text color for navigation items */
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.nav-link:hover, .nav-link:focus {
+  background-color: #f8842b; /* Background color when hovering or focusing on navigation items */
+  color: #000000; /* Text color when hovering or focusing on navigation items */
+}
